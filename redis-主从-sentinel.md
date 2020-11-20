@@ -1,4 +1,5 @@
 # 架构图
+![](https://github.com/imblackjack/gitbook/blob/master/assets/redis-sentinel.png?raw=true)
 
 # 准备配置文件
 ```
