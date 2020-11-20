@@ -178,9 +178,8 @@ DocumentRoot "/vhosts/web2/htdocs"
 [root@root ~]# httpd -t #测试语法是否正确
 [root@root ~]# service httpd reload
 ```
-![图片标题](https://leanote.com/api/file/getImage?fileId=57b67b30ab644135ea055ce2)
-![图片标题](https://leanote.com/api/file/getImage?fileId=57b67b3aab644133ed05697e)
-
+![](https://github.com/imblackjack/gitbook/blob/master/assets/httpd1.png?raw=true)
+![](https://github.com/imblackjack/gitbook/blob/master/assets/httpd2.png?raw=true)
 
 **示例2：基于port**
 ```bash
@@ -196,8 +195,9 @@ DocumentRoot "/vhosts/web3/htdocs"
 Listen 8080                          #确保监听8080端口
 [root@root ~]# service httpd restart #端口改变，重启服务
 ```
-![图片标题](https://leanote.com/api/file/getImage?fileId=57b67b4dab644133ed056981)
-    ![图片标题](https://leanote.com/api/file/getImage?fileId=57b67b5aab644133ed056982)
+![](https://github.com/imblackjack/gitbook/blob/master/assets/httpd3.png?raw=true)
+![](https://github.com/imblackjack/gitbook/blob/master/assets/httpd4.png?raw=true)
+
 **示例3：基于hostname**
 ```bash
 <VirtualHost 192.168.1.3:80> 
