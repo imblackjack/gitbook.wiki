@@ -226,3 +226,4 @@ ETag: "59bf8f7f-e74"
 Accept-Ranges: bytes
 ```
 #####2.本地浏览器测试
+![](https://raw.githubusercontent.com/imblackjack/gitbook/master/assets/浏览器测试结果.jpg)
