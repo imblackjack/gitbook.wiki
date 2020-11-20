@@ -1,6 +1,6 @@
-##apache的工作模式
+## apache的工作模式
 
-###*MPM* 
+### *MPM* 
 $名词解释MPM:Multipath Process Module(多道处理模块)。Linux中常使用prefork, worker, event三种MPM,即apache常用的三种工作模式。$
 
 ***prefork***
@@ -102,7 +102,7 @@ worker的配置：
 				</IfModule>
 ```
 
-##虚拟主机
+## 虚拟主机
 ```
 有三种实现方案：
 基于ip：
