@@ -1,5 +1,5 @@
 # 架构图
-
+![](https://github.com/imblackjack/gitbook/blob/master/assets/mysql主主.png?raw=true)
 
 # 配置
 ```
